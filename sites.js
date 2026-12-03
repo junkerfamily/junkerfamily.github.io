@@ -81,7 +81,7 @@ window.PORTFOLIO = {
     { id: "painttalk", name: "PaintTalk", url: "", group: "kids", host: "local", hidden: true,
       blurb: "Coloring pictures by theme. Lives on this Mac only (Projects/PaintTalk).", tags: ["art", "coloring"] },
     { id: "fred-fixit-shop", name: "Fred's Fix-It Shop", url: "https://freds-fixit-shop.junkerfamily.workers.dev", group: "kids", host: "cloudflare",
-      blurb: "Build a chainsaw, snowblower or go-kart from a box of parts, and learn what each part does as it bolts on. Fred's Helper mode lights up two pieces at a time for little helpers.", tags: ["puzzle", "assembly", "machines", "chainsaw", "snowblower", "go-kart", "learning", "kids", "ipad"], added: "2026-12" },
+      blurb: "Build a chainsaw, snowblower, go-kart, dishwasher, weed whip or air conditioner from a box of parts, and learn what each part does as it bolts on. Fred's Helper mode lights up two pieces at a time for little helpers.", tags: ["puzzle", "assembly", "machines", "chainsaw", "snowblower", "go-kart", "dishwasher", "weed whip", "air conditioner", "learning", "kids", "ipad"], added: "2026-12" },
 
     // ── Games & Puzzles ──
     { id: "tic-tak-3d", name: "Tic-Tak-3D", url: "https://tic-tak-3d.junkerfamily.workers.dev", group: "games", host: "cloudflare",
