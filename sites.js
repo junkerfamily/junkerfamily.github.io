@@ -80,6 +80,8 @@ window.PORTFOLIO = {
       blurb: "Kid-level rocket building game with 3 difficulty levels.", tags: ["space"], added: "2025-03" },
     { id: "painttalk", name: "PaintTalk", url: "", group: "kids", host: "local", hidden: true,
       blurb: "Coloring pictures by theme. Lives on this Mac only (Projects/PaintTalk).", tags: ["art", "coloring"] },
+    { id: "fred-fixit-shop", name: "Fred's Fix-It Shop", url: "https://freds-fixit-shop.junkerfamily.workers.dev", group: "kids", host: "cloudflare",
+      blurb: "Build a chainsaw, snowblower or go-kart from a box of parts, and learn what each part does as it bolts on. Fred's Helper mode lights up two pieces at a time for little helpers.", tags: ["puzzle", "assembly", "machines", "chainsaw", "snowblower", "go-kart", "learning", "kids", "ipad"], added: "2026-12" },
 
     // ── Games & Puzzles ──
     { id: "tic-tak-3d", name: "Tic-Tak-3D", url: "https://tic-tak-3d.junkerfamily.workers.dev", group: "games", host: "cloudflare",
@@ -92,8 +94,6 @@ window.PORTFOLIO = {
       blurb: "The Saving Sabrina sequel: row to three islands past coconuts and trolls to find great-grandmother Celia's treasure. Needs the secret word from the map in the tower.", tags: ["puzzle", "princess", "islands", "sokoban"], added: "2026-11" },
     { id: "gear-world", name: "Gear World", url: "https://junkerfamily.github.io/gear-world/", repo: "https://github.com/junkerfamily/gear-world", group: "games", host: "github",
       blurb: "Place the right-sized gears to power a windmill, an oil rig and a clock tower.", tags: ["puzzle", "gears", "machines"], added: "2026-11" },
-    { id: "fred-fixit-shop", name: "Fred's Fix-It Shop", url: "https://freds-fixit-shop.junkerfamily.workers.dev", group: "games", host: "cloudflare",
-      blurb: "Build each part of a broken machine from a box of pieces, bolt them together, and see if she runs. Fred's Helper mode lights up two pieces at a time for little helpers.", tags: ["puzzle", "assembly", "machines", "chainsaw", "snowblower", "kids", "ipad"], added: "2026-12" },
     { id: "twin-drop", name: "Twin Drop", url: "https://junkerfamily.github.io/twin-drop/", repo: "https://github.com/junkerfamily/twin-drop", group: "games", host: "github",
       blurb: "Two falling-block wells at once, one hand each. Needs a keyboard.", tags: ["blocks", "keyboard", "two-handed"], added: "2026-11" },
     { id: "greed", name: "Greed", url: "https://junkerfamily.github.io/Greed/", repo: "https://github.com/junkerfamily/Greed", group: "games", host: "github", private: true,
