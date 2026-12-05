@@ -118,7 +118,7 @@ window.PORTFOLIO = {
       blurb: "Simple messaging made for my special-needs son.", tags: ["messaging", "accessibility"], star: true, added: "2026-10" },
     { id: "bp-journal", name: "BP Journal", url: "https://bp-journal.junkerfamily.workers.dev", repo: "https://github.com/junkerfamily/BloodPressureJournal", group: "family", host: "cloudflare", private: true,
       blurb: "Snap a photo of your blood pressure monitor — AI reads the numbers, then track the trend.", tags: ["health", "blood pressure", "camera", "ai", "chart"], daily: true, added: "2026-11" },
-    { id: "homekeep", name: "HomeKeep", url: "https://homekeep.junkerfamily.workers.dev", group: "family", host: "cloudflare",
+    { id: "homekeep", name: "HomeKeep", url: "https://homekeep.junkerfamily.workers.dev", repo: "https://github.com/junkerfamily/HomeKeep", group: "family", host: "cloudflare", private: true,
       blurb: "Keep up with everything the house needs — filters, batteries, gutters — with due dates, a status report and calendar reminders.", tags: ["house", "home", "maintenance", "reminders", "calendar"], added: "2026-12" },
     { id: "honeydo", name: "HoneyDo", url: "https://junkerfamily.github.io/HoneyDo/", repo: "https://github.com/junkerfamily/HoneyDo", group: "family", host: "github", private: true,
       blurb: "Quick and easy honey-do list for couples.", tags: ["tasks"], added: "2026-01" },
