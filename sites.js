@@ -82,6 +82,8 @@ window.PORTFOLIO = {
       blurb: "Coloring pictures by theme. Lives on this Mac only (Projects/PaintTalk).", tags: ["art", "coloring"] },
     { id: "fred-fixit-shop", name: "Fred's Fix-It Shop", url: "https://freds-fixit-shop.junkerfamily.workers.dev", group: "kids", host: "cloudflare",
       blurb: "Build a chainsaw, snowblower, go-kart, dishwasher, weed whip or air conditioner from a box of parts, and learn what each part does as it bolts on. Fred's Helper mode lights up two pieces at a time for little helpers.", tags: ["puzzle", "assembly", "machines", "chainsaw", "snowblower", "go-kart", "dishwasher", "weed whip", "air conditioner", "learning", "kids", "ipad"], added: "2026-12" },
+    { id: "fun-factory", name: "The Fun Factory", url: "https://fun-factory.junkerfamily.workers.dev", group: "kids", host: "cloudflare",
+      blurb: "Fred's Fix-It Shop's sister site: build a snowman rocket, a sports car or a hot air balloon from a box of parts, learn what each part does, then watch it launch, zoom or float away. Penny's Helper mode lights up two pieces at a time for little helpers.", tags: ["puzzle", "assembly", "rocket", "sports car", "hot air balloon", "learning", "kids", "ipad"], added: "2026-12" },
 
     // ── Games & Puzzles ──
     { id: "tic-tak-3d", name: "Tic-Tak-3D", url: "https://tic-tak-3d.junkerfamily.workers.dev", group: "games", host: "cloudflare",
@@ -116,6 +118,8 @@ window.PORTFOLIO = {
       blurb: "Simple messaging made for my special-needs son.", tags: ["messaging", "accessibility"], star: true, added: "2026-10" },
     { id: "bp-journal", name: "BP Journal", url: "https://bp-journal.junkerfamily.workers.dev", repo: "https://github.com/junkerfamily/BloodPressureJournal", group: "family", host: "cloudflare", private: true,
       blurb: "Snap a photo of your blood pressure monitor — AI reads the numbers, then track the trend.", tags: ["health", "blood pressure", "camera", "ai", "chart"], daily: true, added: "2026-11" },
+    { id: "homekeep", name: "HomeKeep", url: "https://homekeep.junkerfamily.workers.dev", group: "family", host: "cloudflare",
+      blurb: "Keep up with everything the house needs — filters, batteries, gutters — with due dates, a status report and calendar reminders.", tags: ["house", "home", "maintenance", "reminders", "calendar"], added: "2026-12" },
     { id: "honeydo", name: "HoneyDo", url: "https://junkerfamily.github.io/HoneyDo/", repo: "https://github.com/junkerfamily/HoneyDo", group: "family", host: "github", private: true,
       blurb: "Quick and easy honey-do list for couples.", tags: ["tasks"], added: "2026-01" },
     { id: "eventmaker", name: "EventMaker", url: "https://junkerfamily.github.io/EventMaker/", repo: "https://github.com/junkerfamily/EventMaker", group: "family", host: "github",
