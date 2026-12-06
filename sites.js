@@ -120,6 +120,8 @@ window.PORTFOLIO = {
       blurb: "Snap a photo of your blood pressure monitor — AI reads the numbers, then track the trend.", tags: ["health", "blood pressure", "camera", "ai", "chart"], daily: true, added: "2026-11" },
     { id: "homekeep", name: "HomeKeep", url: "https://homekeep.junkerfamily.workers.dev", repo: "https://github.com/junkerfamily/HomeKeep", group: "family", host: "cloudflare", private: true,
       blurb: "Keep up with everything the house needs — filters, batteries, gutters — with due dates, a status report and calendar reminders.", tags: ["house", "home", "maintenance", "reminders", "calendar"], added: "2026-12" },
+    { id: "lawn-plan", name: "Lawn Plan", url: "https://junkerfamily.github.io/LawnPlan/", repo: "https://github.com/junkerfamily/LawnPlan", group: "family", host: "github", private: true,
+      blurb: "Month-by-month lawn care checklist — mow, feed, weed, water and seed at the right time, with calendar reminders.", tags: ["lawn", "yard", "grass", "garden", "checklist", "calendar"], added: "2026-12" },
     { id: "honeydo", name: "HoneyDo", url: "https://junkerfamily.github.io/HoneyDo/", repo: "https://github.com/junkerfamily/HoneyDo", group: "family", host: "github", private: true,
       blurb: "Quick and easy honey-do list for couples.", tags: ["tasks"], added: "2026-01" },
     { id: "eventmaker", name: "EventMaker", url: "https://junkerfamily.github.io/EventMaker/", repo: "https://github.com/junkerfamily/EventMaker", group: "family", host: "github",
