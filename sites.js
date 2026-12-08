@@ -85,7 +85,7 @@ window.PORTFOLIO = {
     { id: "fun-factory", name: "The Fun Factory", url: "https://fun-factory.junkerfamily.workers.dev", group: "kids", host: "cloudflare",
       blurb: "Fred's Fix-It Shop's sister site: build a snowman rocket, a sports car or a hot air balloon from a box of parts, learn what each part does, then watch it launch, zoom or float away. Penny's Helper mode lights up two pieces at a time for little helpers.", tags: ["puzzle", "assembly", "rocket", "sports car", "hot air balloon", "learning", "kids", "ipad"], added: "2026-12" },
     { id: "kanga", name: "Kanga", url: "https://junkerfamily.github.io/Kanga/", repo: "https://github.com/junkerfamily/Kanga", group: "kids", host: "github",
-      blurb: "Kanga training: learn to hop Kanga home across traffic and rivers, from first steps to pro in 20 levels.", tags: ["educational", "game", "kangaroo", "hopping", "levels", "kids"], added: "2026-12" },
+      blurb: "Kanga training: learn to hop Kanga home across traffic and rivers, from first steps to pro in 25 levels, with tighter traffic, faster logs and a race against the clock at the end.", tags: ["educational", "game", "kangaroo", "hopping", "levels", "kids"], added: "2026-12" },
 
     // ── Games & Puzzles ──
     { id: "tic-tak-3d", name: "Tic-Tak-3D", url: "https://tic-tak-3d.junkerfamily.workers.dev", group: "games", host: "cloudflare",
