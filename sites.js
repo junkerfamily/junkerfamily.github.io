@@ -149,7 +149,7 @@ window.PORTFOLIO = {
       blurb: "Snowplow helper and tracker.", tags: ["snow", "tracker"], added: "2026-09" },
     { id: "myfavorites", name: "My Favorites", url: "https://junkerfamily.github.io/MyFavorites/", repo: "https://github.com/junkerfamily/MyFavorites", group: "tools", host: "github",
       blurb: "Links manager — the old version of this page.", tags: ["links"], hidden: true, added: "2025-10" },
-    { id: "stock-screener", name: "Stock Screener", url: "https://stocks.888moonlightdrive.com", group: "tools", host: "local", hidden: true,
+    { id: "stock-screener", name: "Stock Screener", url: "https://stocks.888moonlightdrive.com", group: "tools", host: "cloudflare",
       blurb: "Finviz-style screener for 5,800 US stocks — filters, presets, charts.", tags: ["stocks", "finance", "screener"], added: "2026-12",
       todo: "Runs on my Mac via Cloudflare Tunnel, behind an email login; only up while the Mac is awake." },
     { id: "prototyper", name: "Request Prototyper", url: "", group: "tools", host: "local", hidden: true,
