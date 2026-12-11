@@ -72,6 +72,8 @@ window.PORTFOLIO = {
       blurb: "A visual calculator — see the answer in dots, carrots, gardens and baskets.", tags: ["math"], star: true, added: "2026-11" },
     { id: "spaceship", name: "Explorer 1 Flight Deck", url: "https://junkerfamily.github.io/spaceship/", repo: "https://github.com/junkerfamily/spaceship", group: "kids", host: "github",
       blurb: "Pretend spaceship mission control for the iPad.", tags: ["space", "ipad", "pretend"], star: true, added: "2026-11" },
+    { id: "calendar-fun", name: "Calendar Fun", url: "https://junkerfamily.github.io/CalendarFun/", repo: "https://github.com/junkerfamily/CalendarFun", group: "kids", host: "github", private: true,
+      blurb: "Picture calendar for the iPad — tap a day to see an animated holiday, birthday or famous moment, read aloud.", tags: ["calendar", "ipad", "holidays", "history", "read aloud"], added: "2026-12" },
     { id: "wordy", name: "Wordy", url: "https://junkerfamily.github.io/Wordy/", repo: "https://github.com/junkerfamily/Wordy", group: "kids", host: "github",
       blurb: "Word trainer for kids.", tags: ["reading", "spelling"], added: "2026-04" },
     { id: "christmas-tree", name: "Christmas Tree Builder", url: "https://junkerfamily.github.io/ChristmasTree/", repo: "https://github.com/junkerfamily/ChristmasTree", group: "kids", host: "github", private: true,
