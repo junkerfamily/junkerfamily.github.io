@@ -88,6 +88,8 @@ window.PORTFOLIO = {
       blurb: "Fred's Fix-It Shop's sister site: build a snowman rocket, a sports car or a hot air balloon from a box of parts, learn what each part does, then watch it launch, zoom or float away. Penny's Helper mode lights up two pieces at a time for little helpers.", tags: ["puzzle", "assembly", "rocket", "sports car", "hot air balloon", "learning", "kids", "ipad"], added: "2026-12" },
     { id: "kanga", name: "Kanga", url: "https://junkerfamily.github.io/Kanga/", repo: "https://github.com/junkerfamily/Kanga", group: "kids", host: "github",
       blurb: "Kanga training: learn to hop Kanga home across traffic and rivers, from first steps to pro in 35 levels: tight traffic, racing logs, poison spiders to squash, sparkle hints, and five master levels with no help at all.", tags: ["educational", "game", "kangaroo", "hopping", "levels", "kids"], added: "2026-12" },
+    { id: "ai-milestones", name: "Wait, AI did what?", url: "https://junkerfamily.github.io/ai-milestones/", repo: "https://github.com/junkerfamily/ai-milestones", group: "kids", host: "github",
+      blurb: "The AI milestones that made people gasp, from 1950 to today, each with its catch. Guess a famous Go move, chat with a 1966 chatbot, and guess the year.", tags: ["ai", "history", "timeline", "science", "quiz", "learning"], added: "2026-12" },
 
     // ── Games & Puzzles ──
     { id: "tic-tak-3d", name: "Tic-Tak-3D", url: "https://tic-tak-3d.junkerfamily.workers.dev", group: "games", host: "cloudflare",
