@@ -132,8 +132,8 @@ window.PORTFOLIO = {
       blurb: "Voice calendar — say it, and it becomes an event.", tags: ["calendar", "voice"], added: "2025-09" },
     { id: "one-stop-recipes", name: "One Stop Recipes", url: "https://one-stop-recipes.pages.dev", group: "family", host: "cloudflare",
       blurb: "196 recipes with ten ingredients or fewer — search, print a recipe card, and build a shopping list by aisle.", tags: ["recipes", "cooking", "food", "baking"], added: "2026-11" },
-    { id: "dvd-library", name: "DVD Library", url: "", repo: "https://github.com/junkerfamily/dvd-library", group: "family", host: "cloudflare", private: true, hidden: true,
-      blurb: "Phone app for cataloguing DVDs by barcode, with eBay values. (Add its workers.dev link.)", tags: ["movies", "barcode"], added: "2026-11" },
+    { id: "dvd-library", name: "DVD Library", url: "https://dvd-library.junkerfamily.workers.dev", repo: "https://github.com/junkerfamily/dvd-library", group: "family", host: "cloudflare", private: true, hidden: true,
+      blurb: "Phone app for cataloguing DVDs by barcode, with eBay values.", tags: ["movies", "barcode"], added: "2026-11" },
     { id: "daily-readings", name: "Catholic Readings Explainer", url: "", repo: "https://github.com/junkerfamily/DailyReadings", group: "family", host: "github", private: true, hidden: true,
       blurb: "Daily Mass readings with AI explanations at different grade levels.", tags: ["faith", "ai"], daily: true, added: "2025-12" },
 
