@@ -92,6 +92,8 @@ window.PORTFOLIO = {
       blurb: "The AI milestones that made people gasp, from 1950 to today, each with its catch. Guess a famous Go move, chat with a 1966 chatbot, and guess the year.", tags: ["ai", "history", "timeline", "science", "quiz", "learning"], added: "2026-12" },
 
     // ── Games & Puzzles ──
+    { id: "loombreaker", name: "Loombreaker", url: "https://junkerfamily.github.io/loombreaker/", repo: "https://github.com/junkerfamily/loombreaker", group: "games", host: "github",
+      blurb: "Fly a one-mile 3D canyon at full speed, fight off the Thornwings, and hit the Knot while its petals are open.", tags: ["3d", "space", "shooter", "flying", "arcade"], added: "2026-12" },
     { id: "eighty-quarters", name: "Eighty Quarters", url: "https://junkerfamily.github.io/eighty-quarters/", repo: "https://github.com/junkerfamily/eighty-quarters", group: "games", host: "github",
       blurb: "Lead a country through 20 years of AI, one quarter at a time, and try to keep all nine income groups on the happy path.", tags: ["ai", "simulation", "economy", "strategy", "world", "future"], added: "2026-12" },
     { id: "tic-tak-3d", name: "Tic-Tak-3D", url: "https://tic-tak-3d.junkerfamily.workers.dev", group: "games", host: "cloudflare",
