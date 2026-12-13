@@ -92,6 +92,8 @@ window.PORTFOLIO = {
       blurb: "The AI milestones that made people gasp, from 1950 to today, each with its catch. Guess a famous Go move, chat with a 1966 chatbot, and guess the year.", tags: ["ai", "history", "timeline", "science", "quiz", "learning"], added: "2026-12" },
 
     // ── Games & Puzzles ──
+    { id: "eighty-quarters", name: "Eighty Quarters", url: "https://junkerfamily.github.io/eighty-quarters/", repo: "https://github.com/junkerfamily/eighty-quarters", group: "games", host: "github",
+      blurb: "Lead a country through 20 years of AI, one quarter at a time, and try to keep all nine income groups on the happy path.", tags: ["ai", "simulation", "economy", "strategy", "world", "future"], added: "2026-12" },
     { id: "tic-tak-3d", name: "Tic-Tak-3D", url: "https://tic-tak-3d.junkerfamily.workers.dev", group: "games", host: "cloudflare",
       blurb: "Three in a row on a twistable 3D cube. Twist the faces like a Rubik's cube to move everyone's marks — play a friend, the computer, or online.", tags: ["3d", "tic-tac-toe", "rubik", "strategy", "online", "two-player"], added: "2026-12" },
     { id: "santa-trainer", name: "The Santa Trainer", url: "https://the-santa-trainer.junkerfamily.workers.dev", repo: "https://github.com/junkerfamily/TheSantaTrainer", group: "games", host: "cloudflare", private: true,
