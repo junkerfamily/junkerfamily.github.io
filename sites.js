@@ -92,6 +92,8 @@ window.PORTFOLIO = {
       blurb: "The AI milestones that made people gasp, from 1950 to today, each with its catch. Guess a famous Go move, chat with a 1966 chatbot, and guess the year.", tags: ["ai", "history", "timeline", "science", "quiz", "learning"], added: "2026-12" },
 
     // ── Games & Puzzles ──
+    { id: "furry-monsters", name: "Furry Monsters", url: "https://junkerfamily.github.io/furry-monsters/", repo: "https://github.com/junkerfamily/furry-monsters", group: "games", host: "github",
+      blurb: "Three furry friends, three tools, one broken trail. Smash, chop and dig through nine camps to get everyone home, with hints and undo.", tags: ["puzzle", "monsters", "pixel art", "co-op", "cozy", "ipad"], added: "2026-12" },
     { id: "retro-tower", name: "Retro Tower", url: "https://junkerfamily.github.io/retro-tower/", repo: "https://github.com/junkerfamily/retro-tower", group: "games", host: "github",
       blurb: "Ten floors, ten arcade games, one elevator. Win each floor to reach the roof.", tags: ["arcade", "retro", "tower", "elevator", "puzzle", "boss"], added: "2026-12" },
     { id: "loombreaker", name: "Loombreaker", url: "https://junkerfamily.github.io/loombreaker/", repo: "https://github.com/junkerfamily/loombreaker", group: "games", host: "github",
