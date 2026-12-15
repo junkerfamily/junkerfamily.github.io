@@ -114,6 +114,8 @@ window.PORTFOLIO = {
       blurb: "Place the right-sized gears to power 7 machines, from a windmill and a drawbridge to a carnival, a sawmill and a gold mine.", tags: ["puzzle", "gears", "machines"], added: "2026-11" },
     { id: "twin-drop", name: "Twin Drop", url: "https://junkerfamily.github.io/twin-drop/", repo: "https://github.com/junkerfamily/twin-drop", group: "games", host: "github",
       blurb: "Two falling-block wells at once, one hand each. Needs a keyboard.", tags: ["blocks", "keyboard", "two-handed"], added: "2026-11" },
+    { id: "the-shooter", name: "The Shooter", url: "https://junkerfamily.github.io/the-shooter/", repo: "https://github.com/junkerfamily/the-shooter", group: "games", host: "github",
+      blurb: "Basketball free throws and three-pointers: drag to aim and set power, hold for backspin.", tags: ["basketball", "sports", "free throw", "three-pointer", "touch", "ipad"], added: "2026-12" },
     { id: "greed", name: "Greed", url: "https://junkerfamily.github.io/Greed/", repo: "https://github.com/junkerfamily/Greed", group: "games", host: "github", private: true,
       blurb: "Chase the leprechaun's gold — just don't lose it all.", tags: ["luck", "gold"], added: "2026-10" },
     { id: "wordfall", name: "Worder Fall", url: "https://junkerfamily.github.io/Wordfall/", repo: "https://github.com/junkerfamily/Wordfall", group: "games", host: "github", private: true,
