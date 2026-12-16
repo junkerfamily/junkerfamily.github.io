@@ -116,6 +116,8 @@ window.PORTFOLIO = {
       blurb: "Two falling-block wells at once, one hand each. Needs a keyboard.", tags: ["blocks", "keyboard", "two-handed"], added: "2026-11" },
     { id: "the-shooter", name: "The Shooter", url: "https://junkerfamily.github.io/the-shooter/", repo: "https://github.com/junkerfamily/the-shooter", group: "games", host: "github",
       blurb: "Basketball free throws and three-pointers, solo or against the computer, plus an \"I can do it!\" mode for little ones: drag to aim and set power, hold for backspin.", tags: ["basketball", "sports", "free throw", "three-pointer", "touch", "ipad", "computer opponent", "vs", "kids", "easy", "special needs"], added: "2026-12" },
+    { id: "the-bowler", name: "The Bowler", url: "https://junkerfamily.github.io/the-bowler/", repo: "https://github.com/junkerfamily/the-bowler", group: "games", host: "github",
+      blurb: "Ten-pin bowling with real hook and pin action: a full game, spare practice, or against the computer, plus an \"I can do it!\" mode with bumpers for little ones.", tags: ["bowling", "sports", "strike", "spare", "touch", "ipad", "computer opponent", "vs", "kids", "easy", "special needs"], added: "2026-12" },
     { id: "greed", name: "Greed", url: "https://junkerfamily.github.io/Greed/", repo: "https://github.com/junkerfamily/Greed", group: "games", host: "github", private: true,
       blurb: "Chase the leprechaun's gold — just don't lose it all.", tags: ["luck", "gold"], added: "2026-10" },
     { id: "wordfall", name: "Worder Fall", url: "https://junkerfamily.github.io/Wordfall/", repo: "https://github.com/junkerfamily/Wordfall", group: "games", host: "github", private: true,
