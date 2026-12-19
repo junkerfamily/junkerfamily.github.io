@@ -156,6 +156,8 @@ window.PORTFOLIO = {
       blurb: "Daily Mass readings with AI explanations at different grade levels.", tags: ["faith", "ai"], daily: true, added: "2025-12" },
 
     // ── Tools & Calculators ──
+    { id: "kidpaint", name: "KidPaint", url: "https://junkerfamily.github.io/KidPaint/", repo: "https://github.com/junkerfamily/KidPaint", group: "tools", host: "github",
+      blurb: "A first art studio for little ones: brushes, stamps, shapes and coloring pages, with big Easy Buttons so no dragging is needed.", tags: ["art", "paint", "drawing", "coloring", "kids", "ipad", "easy", "accessibility"], added: "2026-12" },
     { id: "home-designer", name: "On Center Home Designer", url: "https://junkerfamily.github.io/home-designer/", repo: "https://github.com/junkerfamily/home-designer", group: "tools", host: "github",
       blurb: "Step-by-step floor plan wizard for young architects: outline on a 16-inch grid, windows, doors, a bathroom and walls, with code checks, then walk through it in 3D.", tags: ["architecture", "floor plan", "house", "design", "building code", "blueprint", "3d", "walkthrough"], added: "2026-12" },
     { id: "cold-blast", name: "Physics Playground", url: "https://junkerfamily.github.io/physics-playground/", repo: "https://github.com/junkerfamily/physics-playground", group: "tools", host: "github",
