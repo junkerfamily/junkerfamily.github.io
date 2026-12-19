@@ -92,6 +92,8 @@ window.PORTFOLIO = {
       blurb: "Kanga training: learn to hop Kanga home across traffic and rivers, from first steps to pro in 35 levels: tight traffic, racing logs, poison spiders to squash, sparkle hints, and five master levels with no help at all.", tags: ["educational", "game", "kangaroo", "hopping", "levels", "kids"], added: "2026-12" },
     { id: "ai-milestones", name: "Wait, AI did what?", url: "https://junkerfamily.github.io/ai-milestones/", repo: "https://github.com/junkerfamily/ai-milestones", group: "kids", host: "github",
       blurb: "The AI milestones that made people gasp, from 1950 to today, each with its catch. Guess a famous Go move, chat with a 1966 chatbot, and guess the year.", tags: ["ai", "history", "timeline", "science", "quiz", "learning"], added: "2026-12" },
+    { id: "kidpaint", name: "KidPaint", url: "https://junkerfamily.github.io/KidPaint/", repo: "https://github.com/junkerfamily/KidPaint", group: "kids", host: "github",
+      blurb: "A first art studio for little ones: brushes, stamps, shapes and coloring pages, with big Easy Buttons so no dragging is needed.", tags: ["art", "paint", "drawing", "coloring", "kids", "ipad", "easy", "accessibility"], added: "2026-12" },
 
     // ── Games & Puzzles ──
     { id: "junker-speedway", name: "Junker Speedway", url: "https://junker-speedway.junkerfamily.workers.dev", group: "games", host: "cloudflare",
@@ -156,8 +158,6 @@ window.PORTFOLIO = {
       blurb: "Daily Mass readings with AI explanations at different grade levels.", tags: ["faith", "ai"], daily: true, added: "2025-12" },
 
     // ── Tools & Calculators ──
-    { id: "kidpaint", name: "KidPaint", url: "https://junkerfamily.github.io/KidPaint/", repo: "https://github.com/junkerfamily/KidPaint", group: "tools", host: "github",
-      blurb: "A first art studio for little ones: brushes, stamps, shapes and coloring pages, with big Easy Buttons so no dragging is needed.", tags: ["art", "paint", "drawing", "coloring", "kids", "ipad", "easy", "accessibility"], added: "2026-12" },
     { id: "home-designer", name: "On Center Home Designer", url: "https://junkerfamily.github.io/home-designer/", repo: "https://github.com/junkerfamily/home-designer", group: "tools", host: "github",
       blurb: "Step-by-step floor plan wizard for young architects: outline on a 16-inch grid, windows, doors, a bathroom and walls, with code checks, then walk through it in 3D.", tags: ["architecture", "floor plan", "house", "design", "building code", "blueprint", "3d", "walkthrough"], added: "2026-12" },
     { id: "cold-blast", name: "Physics Playground", url: "https://junkerfamily.github.io/physics-playground/", repo: "https://github.com/junkerfamily/physics-playground", group: "tools", host: "github",
