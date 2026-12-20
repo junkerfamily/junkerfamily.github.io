@@ -64,6 +64,8 @@ window.PORTFOLIO = {
       blurb: "A deep-sea station is flooding: seal the hatches, restore power, and reach the surface.", tags: ["ocean", "sci-fi", "puzzle"], added: "2026-11" },
     { id: "gingerbread-house", name: "The Gingerbread House", url: "https://gingerbread-house-b8u.pages.dev", repo: "https://github.com/junkerfamily/gingerbread-house", group: "escape", host: "cloudflare", private: true,
       blurb: "A faded gingerbread house has lost its secret: bring its colour back, room by room, to get out.", tags: ["christmas", "candy", "puzzle"], added: "2026-12" },
+    { id: "dead-circuit", name: "Dead Circuit", url: "https://dead-circuit-6sw.pages.dev", group: "escape", host: "cloudflare",
+      blurb: "A dark basement and a dead door lock: find the faults and fix them like a real electrician. No hints, and two zaps and you're out.", tags: ["electrical", "challenge", "puzzle"], added: "2026-12" },
     { id: "holiday-host-kit", name: "Holiday Host Kit", url: "https://holiday-escape-party.pages.dev", repo: "https://github.com/junkerfamily/holiday-escape-party", group: "escape", host: "cloudflare", private: true,
       blurb: "Host a Christmas escape room party — two rooms, printables, and free previews to try first.", tags: ["christmas", "party", "host", "printable", "puzzle"], added: "2026-11" },
     { id: "escape-room-trainer", name: "Escape Room Trainer", url: "https://junkerfamily.github.io/escape-room-trainer/", repo: "https://github.com/junkerfamily/escape-room-trainer", group: "escape", host: "github",
