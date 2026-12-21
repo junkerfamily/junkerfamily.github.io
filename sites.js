@@ -162,6 +162,8 @@ window.PORTFOLIO = {
     // ── Tools & Calculators ──
     { id: "home-designer", name: "On Center Home Designer", url: "https://junkerfamily.github.io/home-designer/", repo: "https://github.com/junkerfamily/home-designer", group: "tools", host: "github",
       blurb: "Step-by-step floor plan wizard for young architects: outline on a 16-inch grid, windows, doors, a bathroom and walls, with code checks, then walk through it in 3D.", tags: ["architecture", "floor plan", "house", "design", "building code", "blueprint", "3d", "walkthrough"], added: "2026-12" },
+    { id: "3-way-switch-trainer", name: "3-Way Switch Trainer", url: "https://junkerfamily.github.io/3-way-switch-trainer/", repo: "https://github.com/junkerfamily/3-way-switch-trainer", group: "tools", host: "github",
+      blurb: "Practice wiring 3-way switches at the bottom and top of the stairs: shut off the breaker, wire both boxes, then test the light.", tags: ["electrical", "wiring", "training", "home"], added: "2026-12" },
     { id: "cold-blast", name: "Physics Playground", url: "https://junkerfamily.github.io/physics-playground/", repo: "https://github.com/junkerfamily/physics-playground", group: "tools", host: "github",
       blurb: "Hands-on physics demos: cold gas, hydraulics, siphons, relativity, rockets, and a two-stroke engine.", tags: ["science", "physics", "simulation", "oxygen", "hydraulics", "pressure", "siphon", "water", "relativity", "time dilation", "rocket", "momentum", "engine", "two-stroke"], added: "2026-11" },
     { id: "scan-to-pdf", name: "Scan to PDF", url: "https://junkerfamily.github.io/scan-to-pdf/", repo: "https://github.com/junkerfamily/scan-to-pdf", group: "tools", host: "github",
