@@ -100,6 +100,8 @@ window.PORTFOLIO = {
       blurb: "Take pictures, turn them into coloring pages, and print your own coloring book.", tags: ["art", "coloring", "camera", "photos", "pdf", "print", "kids", "ipad"], added: "2026-12" },
 
     // ── Games & Puzzles ──
+    { id: "drag-racer", name: "Brainerd Drag Racer", url: "https://junkerfamily.github.io/drag-racer/", group: "games", host: "github",
+      blurb: "3D drag racing from the driver's seat: do the burnout, stage on the tree, race in sun, rain or snow, and pull the chutes. Five cars, a radio crew and replays.", tags: ["3d", "racing", "cars", "drag racing", "brainerd", "minnesota", "snow"], added: "2026-12" },
     { id: "junker-speedway", name: "Junker Speedway", url: "https://junker-speedway.junkerfamily.workers.dev", group: "games", host: "cloudflare",
       blurb: "Live 3D family dirt race on a figure-8 track. Everyone drives their own car from their own link, with one shared green light and a crossing where you can get T-boned.", tags: ["3d", "racing", "cars", "multiplayer", "online", "family", "dirt track"], added: "2026-12" },
     { id: "furry-monsters", name: "Furry Monsters", url: "https://junkerfamily.github.io/furry-monsters/", repo: "https://github.com/junkerfamily/furry-monsters", group: "games", host: "github",
