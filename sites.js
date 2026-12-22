@@ -96,6 +96,8 @@ window.PORTFOLIO = {
       blurb: "The AI milestones that made people gasp, from 1950 to today, each with its catch. Guess a famous Go move, chat with a 1966 chatbot, and guess the year.", tags: ["ai", "history", "timeline", "science", "quiz", "learning"], added: "2026-12" },
     { id: "kidpaint", name: "KidPaint", url: "https://junkerfamily.github.io/KidPaint/", repo: "https://github.com/junkerfamily/KidPaint", group: "kids", host: "github",
       blurb: "A first art studio for little ones: brushes, stamps, shapes and coloring pages, with big Easy Buttons so no dragging is needed.", tags: ["art", "paint", "drawing", "coloring", "kids", "ipad", "easy", "accessibility"], added: "2026-12" },
+    { id: "photo-coloring-book", name: "My Coloring Book", url: "https://junkerfamily.github.io/photo-coloring-book/", repo: "https://github.com/junkerfamily/photo-coloring-book", group: "kids", host: "github",
+      blurb: "Take pictures, turn them into coloring pages, and print your own coloring book.", tags: ["art", "coloring", "camera", "photos", "pdf", "print", "kids", "ipad"], added: "2026-12" },
 
     // ── Games & Puzzles ──
     { id: "junker-speedway", name: "Junker Speedway", url: "https://junker-speedway.junkerfamily.workers.dev", group: "games", host: "cloudflare",
