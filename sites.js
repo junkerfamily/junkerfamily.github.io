@@ -100,6 +100,7 @@ window.PORTFOLIO = {
       blurb: "Take pictures, turn them into coloring pages, and print your own coloring book.", tags: ["art", "coloring", "camera", "photos", "pdf", "print", "kids", "ipad"], added: "2026-12" },
 
     // ── Games & Puzzles ──
+    { id: "party-night", name: "Party Night", url: "https://junkerfamily.github.io/PartyNight/", repo: "https://github.com/junkerfamily/PartyNight", group: "games", host: "github", blurb: "Six party games for the TV: name the Christmas movie, guess who, zoomed-in photos and a caption contest. Add your own family photos.", tags: ["party", "tv", "group", "teams", "trivia", "christmas", "movies", "photos", "family"], added: "2026-12" },
     { id: "drag-racer", name: "Brainerd Drag Racer", url: "https://junkerfamily.github.io/drag-racer/", group: "games", host: "github",
       blurb: "3D drag racing from the driver's seat: do the burnout, stage on the tree, race in sun, rain or snow, and pull the chutes. Five cars, a radio crew and replays.", tags: ["3d", "racing", "cars", "drag racing", "brainerd", "minnesota", "snow"], added: "2026-12" },
     { id: "junker-speedway", name: "Junker Speedway", url: "https://junker-speedway.junkerfamily.workers.dev", group: "games", host: "cloudflare",
