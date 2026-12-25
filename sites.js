@@ -6,6 +6,7 @@
 //    name     display name
 //    url      live link ("" if it isn't deployed yet)
 //    repo     source code link (optional, shown only in "My view")
+//    shareCode  true to show the Code link to everyone (ignored if private)
 //    group    one of the group ids below
 //    host     "github" | "cloudflare" | "firebase" | "local" | "other"
 //    blurb    one line about it
@@ -100,7 +101,7 @@ window.PORTFOLIO = {
       blurb: "Take pictures, turn them into coloring pages, and print your own coloring book.", tags: ["art", "coloring", "camera", "photos", "pdf", "print", "kids", "ipad"], added: "2026-12" },
 
     // ── Games & Puzzles ──
-    { id: "air-math", name: "Air Math", url: "https://air-math.junkerfamily.workers.dev", repo: "https://github.com/junkerfamily/camera-game", group: "games", host: "cloudflare",
+    { id: "air-math", name: "Air Math", url: "https://air-math.junkerfamily.workers.dev", repo: "https://github.com/junkerfamily/camera-game", shareCode: true, group: "games", host: "cloudflare",
       blurb: "Math you play with your hands: pick two numbers in front of your camera, then karate chop the ball with the answer. Add, subtract, multiply or divide, from warm-up to genius. The video never leaves your computer.", tags: ["math", "multiplication", "division", "addition", "subtraction", "camera", "webcam", "movement", "tv", "learning", "challenge"], added: "2026-12" },
     { id: "dance-party", name: "Boogie's Dance Party", url: "https://boogie-dance-party.junkerfamily.workers.dev", group: "games", host: "cloudflare",
       blurb: "Get moving in front of your camera: dance the YMCA, Chicken Dance and Hokey Pokey, finger paint in the air, or chop fruit with your hands. No timer and no losing, with settings to fit each player. The video never leaves your computer.", tags: ["dance", "exercise", "camera", "webcam", "movement", "tv", "paint", "fruit", "music", "easy", "accessibility"], added: "2026-12" },

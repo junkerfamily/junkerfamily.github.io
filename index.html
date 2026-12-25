@@ -203,7 +203,7 @@
   .host.firebase i { background: var(--fb); } .host.local i { background: var(--local); } .host.other i { background: var(--other); }
   .domain { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
   .owner-links { display: none; gap: 10px; margin-left: auto; }
-  .me .owner-links { display: inline-flex; }
+  .me .owner-links, .owner-links.shared { display: inline-flex; }
   .code-link { color: var(--ink-2); font-weight: 500; cursor: pointer; }
   .code-link:hover, .code-link:focus-visible { color: var(--accent); outline: none; }
   .flag { font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 6px; background: var(--bg-2); color: var(--ink-2); }
@@ -397,7 +397,8 @@
       if (s.private) flags.push('<span class="flag" title="Private repo">🔒</span>');
     }
     const todo = state.me && s.todo ? `<p class="blurb" style="color:var(--accent)">To-do: ${esc(s.todo)}</p>` : '';
-    const ownerLinks = state.me && s.repo ? `<span class="owner-links"><span class="code-link" role="link" tabindex="0" data-href="${esc(s.repo)}">Code ↗</span></span>` : '';
+    const shareCode = s.shareCode && !s.private;
+    const ownerLinks = (state.me || shareCode) && s.repo ? `<span class="owner-links${shareCode ? ' shared' : ''}"><span class="code-link" role="link" tabindex="0" data-href="${esc(s.repo)}">Code ↗</span></span>` : '';
     return `
       <${tag} class="card${off && state.me ? ' off' : ''}" ${attrs} data-id="${esc(s.id)}"${live && framed(s) ? ' data-frame' : ''}>
         <div class="thumb" style="background:linear-gradient(135deg,hsl(${h} 62% 58%),hsl(${(h + 40) % 360} 58% 42%))">
