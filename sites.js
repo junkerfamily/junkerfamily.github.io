@@ -100,6 +100,8 @@ window.PORTFOLIO = {
       blurb: "Take pictures, turn them into coloring pages, and print your own coloring book.", tags: ["art", "coloring", "camera", "photos", "pdf", "print", "kids", "ipad"], added: "2026-12" },
 
     // ── Games & Puzzles ──
+    { id: "air-math", name: "Air Math", url: "https://air-math.junkerfamily.workers.dev", group: "games", host: "cloudflare",
+      blurb: "Math you play with your hands: pick two numbers in front of your camera, then karate chop the ball with the answer. Add, subtract, multiply or divide, from warm-up to genius. The video never leaves your computer.", tags: ["math", "multiplication", "division", "addition", "subtraction", "camera", "webcam", "movement", "tv", "learning", "challenge"], added: "2026-12" },
     { id: "dance-party", name: "Boogie's Dance Party", url: "https://boogie-dance-party.junkerfamily.workers.dev", group: "games", host: "cloudflare",
       blurb: "Get moving in front of your camera: dance the YMCA, Chicken Dance and Hokey Pokey, finger paint in the air, or chop fruit with your hands. No timer and no losing, with settings to fit each player. The video never leaves your computer.", tags: ["dance", "exercise", "camera", "webcam", "movement", "tv", "paint", "fruit", "music", "easy", "accessibility"], added: "2026-12" },
     { id: "party-night", name: "Party Night", url: "https://junkerfamily.github.io/PartyNight/", repo: "https://github.com/junkerfamily/PartyNight", group: "games", host: "github", blurb: "Six party games for the TV: name the Christmas movie, guess who, zoomed-in photos and a caption contest. Add your own family photos.", tags: ["party", "tv", "group", "teams", "trivia", "christmas", "movies", "photos", "family"], added: "2026-12" },
