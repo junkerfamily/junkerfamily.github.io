@@ -101,6 +101,8 @@ window.PORTFOLIO = {
       blurb: "Take pictures, turn them into coloring pages, and print your own coloring book.", tags: ["art", "coloring", "camera", "photos", "pdf", "print", "kids", "ipad"], added: "2026-12" },
 
     // ── Games & Puzzles ──
+    { id: "rainbow-chimes", name: "Rainbow Chimes", url: "https://rainbow-chimes.junkerfamily.workers.dev", group: "games", host: "cloudflare",
+      blurb: "Play music in the air: an arch of eight chimes floats around you, and your hands ring them. Sweep a scale or follow the glowing chime through eight songs, then hear yours played back with a band. The video never leaves your computer.", tags: ["music", "songs", "chimes", "piano", "scale", "camera", "webcam", "movement", "exercise", "tv", "kids"], added: "2026-12" },
     { id: "air-math", name: "Air Math", url: "https://air-math.junkerfamily.workers.dev", repo: "https://github.com/junkerfamily/camera-game", shareCode: true, group: "games", host: "cloudflare",
       blurb: "Math you play with your hands: pick two numbers in front of your camera, then karate chop the ball with the answer. Add, subtract, multiply or divide, from warm-up to genius. The video never leaves your computer.", tags: ["math", "multiplication", "division", "addition", "subtraction", "camera", "webcam", "movement", "tv", "learning", "challenge"], added: "2026-12" },
     { id: "dance-party", name: "Boogie's Dance Party", url: "https://boogie-dance-party.junkerfamily.workers.dev", group: "games", host: "cloudflare",
