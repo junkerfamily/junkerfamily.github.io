@@ -101,6 +101,8 @@ window.PORTFOLIO = {
       blurb: "A first art studio for little ones: brushes, stamps, shapes and coloring pages, with big Easy Buttons so no dragging is needed.", tags: ["art", "paint", "drawing", "coloring", "kids", "ipad", "easy", "accessibility"], added: "2026-12" },
     { id: "photo-coloring-book", name: "My Coloring Book", url: "https://junkerfamily.github.io/photo-coloring-book/", repo: "https://github.com/junkerfamily/photo-coloring-book", group: "kids", host: "github",
       blurb: "Take pictures, turn them into coloring pages, and print your own coloring book.", tags: ["art", "coloring", "camera", "photos", "pdf", "print", "kids", "ipad"], added: "2026-12" },
+    { id: "match-game", name: "Match Game", url: "https://junkerfamily.github.io/match-game/", repo: "https://github.com/junkerfamily/match-game", group: "kids", host: "github",
+      blurb: "Memory match with sports, kitchen or weather cards. Pick how many pairs, then beat your best time and fewest flips.", tags: ["memory", "matching", "cards", "sports", "kitchen", "weather", "kids", "ipad"], added: "2026-12" },
 
     // ── Games & Puzzles ──
     { id: "rainbow-chimes", name: "Rainbow Chimes", url: "https://rainbow-chimes.junkerfamily.workers.dev", repo: "https://github.com/junkerfamily/camera-game", shareCode: true, group: "games", host: "cloudflare",
