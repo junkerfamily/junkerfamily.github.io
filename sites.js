@@ -105,6 +105,8 @@ window.PORTFOLIO = {
       blurb: "Memory match with sports, kitchen, weather or toy cards. Pick how many pairs, then beat your best time and fewest flips.", tags: ["memory", "matching", "cards", "sports", "kitchen", "weather", "toys", "kids", "ipad"], added: "2026-12" },
 
     // ── Games & Puzzles ──
+    { id: "dawn-drift", name: "Dawn Drift", url: "https://junkerfamily.github.io/dawn-drift/", repo: "https://github.com/junkerfamily/dawn-drift", group: "games", host: "github",
+      blurb: "Get a hot air balloon ready at sunrise, float over the river, and set her down in a farmer's field.", tags: ["hot air balloon", "balloon", "flying", "3d", "relaxing", "simulator"], added: "2026-12" },
     { id: "rainbow-chimes", name: "Rainbow Chimes", url: "https://rainbow-chimes.junkerfamily.workers.dev", repo: "https://github.com/junkerfamily/camera-game", shareCode: true, group: "games", host: "cloudflare",
       blurb: "Play music in the air: an arch of eight chimes floats around you, and your hands ring them. Sweep a scale or follow the glowing chime through eight songs, then hear yours played back with a band. The video never leaves your computer.", tags: ["music", "songs", "chimes", "piano", "scale", "camera", "webcam", "movement", "exercise", "tv", "kids"], added: "2026-12" },
     { id: "air-math", name: "Air Math", url: "https://air-math.junkerfamily.workers.dev", repo: "https://github.com/junkerfamily/camera-game", shareCode: true, group: "games", host: "cloudflare",
